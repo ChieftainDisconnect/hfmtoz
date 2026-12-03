@@ -1,0 +1,7 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+aiohttp
+dateparser
+pycryptodome
+requests
+websockets
+websockets_proxy; python_version >= '3.8'
